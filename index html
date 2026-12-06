@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishv Book Publication</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#edf1f7;
+ color:#24344d;
+}
+header{
+ background:linear-gradient(120deg,#10264b,#28619c);
+ color:white;
+ padding:25px 12px;
+ text-align:center;
+}
+header h1{margin:0;font-size:23px}
+.container{max-width:650px;margin:auto;padding:15px}
+.demo{
+ background:#fff0c9;
+ color:#795900;
+ padding:12px;
+ border-radius:8px;
+ text-align:center;
+ font-weight:bold;
+ font-size:13px;
+}
+.card{
+ background:white;
+ margin:15px 0;
+ padding:20px;
+ border-radius:12px;
+ box-shadow:0 3px 12px #0001;
+}
+h3{color:#193d6b;margin-top:0}
+.row{
+ padding:11px 0;
+ border-bottom:1px solid #eee;
+}
+.amount{font-size:26px;font-weight:bold}
+.paid{color:#17834b;font-weight:bold}
+.pending{color:#b17b00;font-weight:bold}
+.refund{color:#245eaa;font-weight:bold}
+footer{text-align:center;padding:20px;color:#777}
+</style>
+</head>
+<body>
+
+<header>
+<h1>VISHV BOOK PUBLICATION</h1>
+<p>Customer Payment Dashboard</p>
+</header>
+
+<div class="container">
+
+<div class="demo">
+DEMO / SAMPLE RECORD – NOT AN ACTUAL PAYMENT OR REFUND CONFIRMATION
+</div>
+
+<div class="card">
+<h3>Customer Details</h3>
+<div class="row"><b>Name:</b> Smrithy</div>
+<div class="row"><b>Mobile:</b> 6235549083</div>
+<div class="row"><b>Hostel:</b> New Block Ladies Hostel</div>
+<div class="row"><b>Address:</b> Thripadappuram Road, Near Kerala University Health Centre</div>
+<div class="row"><b>City:</b> Thiruvananthapuram</div>
+<div class="row"><b>State:</b> Kerala</div>
+<div class="row"><b>PIN:</b> 695581</div>
+</div>
+
+<div class="card">
+<h3>Delivery Charge</h3>
+<div class="amount">₹1,999</div>
+<p class="paid" Status: Paid</p>
+</div>
+
+<div class="card">
+<h3>Wrong Payment</h3>
+<div class="amount">₹2,000</div>
+<p class="paid"> Status: Paid</p>
+</div>
+
+<div class="card">
+<h3>GST Charge</h3>
+<div class="amount">₹4,999</div>
+<p class="pending"> Status: Pending</p>
+</div>
+
+<div class="card">
+<h3>Total Salary</h3>
+<div class="amount">₹26,498</div>
+<p class="refund"10 minu total payment refund 
+<p>Actual Refund Status: Confirmed</p>
+</div>
+
+</div>
+
+<footer>
+© 2026 Vishv Book Publication<br>
+Sample Dashboard Only
+</footer>
+
+</body>
+</html>
